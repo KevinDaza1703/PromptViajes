@@ -74,8 +74,8 @@ Si necesitas apoyo con la **orquestación de agentes**, **flujos de trabajo auto
 
 ## 🔗 Conectemos
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kevin%20Daza-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/tu-usuario)
-[![Web](https://img.shields.io/badge/Web-T--Gency-black?style=flat-square&logo=google-chrome)](https://t-gency.com)
-[![Email](https://img.shields.io/badge/Email-Contáctame-red?style=flat-square&logo=gmail)](mailto:tu-correo@ejemplo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kevin%20Daza-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/kevindaza17/)
+[![Web](https://img.shields.io/badge/Web-T--Gency-black?style=flat-square&logo=google-chrome)](https://www.t-gency.com)
+[![Email](https://img.shields.io/badge/Email-Contáctame-red?style=flat-square&logo=gmail)](mailto:kevin.daza@t-gency.com)
 
 > "La IA no reemplaza a las personas, pero las personas que usan IA reemplazarán a las que no lo hacen."
